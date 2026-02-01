@@ -1,0 +1,11 @@
+*-lock.json
+node_modules/
+dist/
+build/
+*.log
+*.lock
+.env
+.env.local
+.env.*.local
+*.cache
+.DS_Store

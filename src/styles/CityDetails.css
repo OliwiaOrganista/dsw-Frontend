@@ -1,0 +1,137 @@
+.city-details {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.current-weather {
+  background-color: #333;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.current-main {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 30px;
+}
+
+.current-icon {
+  font-size: 96px;
+}
+
+.current-info h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.current-condition {
+  font-size: 18px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.current-temp {
+  font-size: 48px;
+  color: #4fc3f7;
+  font-weight: bold;
+}
+
+.weather-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.detail-item {
+  background-color: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #4fc3f7;
+}
+
+.detail-label {
+  font-size: 12px;
+  color: #aaa;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.detail-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.rainfall-info {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.forecast {
+  background-color: #333;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.forecast h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.forecast-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.forecast-item {
+  background-color: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #444;
+  transition: all 0.3s ease;
+}
+
+.forecast-item:hover {
+  background-color: #3d3d3d;
+  border-color: #666;
+}
+
+.forecast-day {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #4fc3f7;
+}
+
+.forecast-icon {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.forecast-condition {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.forecast-temp {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.forecast-max {
+  color: #ff6b6b;
+}
+
+.forecast-min {
+  color: #4fc3f7;
+}
